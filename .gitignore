@@ -1,0 +1,16 @@
+.vs/
+Debug/
+Release/
+x64/
+*.user
+*.VC.db
+*.opendb
+*.suo
+*.ipch
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.res
+*.log
+simulation_results.db
